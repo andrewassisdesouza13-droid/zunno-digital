@@ -250,3 +250,4 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition-duration:.01s!important}}
 .gimg .foto.case{filter:brightness(.5) blur(16px);transform:scale(1.18)}
+.galeria.tres{grid-template-columns:repeat(3,1fr)}
