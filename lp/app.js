@@ -5,10 +5,14 @@
   var msg = b.getAttribute('data-msg'), vazia = b.getAttribute('data-msg-vazia');
   function evento(nome, extra) { try { (window.dataLayer = window.dataLayer || []).push(Object.assign({ event: nome, segmento: seg }, extra || {})); } catch (e) {} }
   evento('pagina_vista');
-  // faixa e linha riscada da Black Friday: só de 27 a 30/11/2026 (horário de Brasília)
-  var agora = Date.now(), ini = Date.parse('2026-11-27T00:00:00-03:00'), fim = Date.parse('2026-12-01T00:00:00-03:00');
+  // Black Friday: faixa no topo e preço de R$ 530 no lugar do R$ 890, de 26 a 30/11/2026 (horário de Brasília).
+  // A diretoria pediu para ligar já em 26/11. Em 01/12 volta sozinho para o preço normal.
+  var agora = Date.now(), ini = Date.parse('2026-11-26T00:00:00-03:00'), fim = Date.parse('2026-12-01T00:00:00-03:00');
   var bf = agora >= ini && agora < fim;
-  if (bf) d.querySelectorAll('[data-bf]').forEach(function (el) { el.hidden = false; });
+  if (bf) {
+    d.querySelectorAll('[data-bf]').forEach(function (el) { el.hidden = false; });
+    d.querySelectorAll('[data-sem-bf]').forEach(function (el) { el.hidden = true; });
+  }
   // campos
   d.querySelectorAll('[data-campo]').forEach(function (f) {
     var inp = f.querySelector('input'), rot = f.querySelector('[data-rot]'), sem = f.querySelector('[data-sem-ig]');
