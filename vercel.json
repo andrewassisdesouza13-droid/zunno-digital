@@ -3,6 +3,14 @@
   "buildCommand": null,
   "rewrites": [
     {
+      "source": "/dentistas",
+      "destination": "/lp-dentistas.html"
+    },
+    {
+      "source": "/construtoras",
+      "destination": "/lp-construtoras.html"
+    },
+    {
       "source": "/(.*)",
       "has": [{ "type": "host", "value": "orcamento.zunno.digital" }],
       "destination": "/orcamento.html"
