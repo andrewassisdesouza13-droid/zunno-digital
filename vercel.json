@@ -11,18 +11,57 @@
       "destination": "/lp-construtoras.html"
     },
     {
+      "source": "/estetica-automotiva",
+      "destination": "/lp-estetica-automotiva.html"
+    },
+    {
+      "source": "/oficinas",
+      "destination": "/lp-oficinas.html"
+    },
+    {
+      "source": "/piscinas",
+      "destination": "/lp-piscinas.html"
+    },
+    {
+      "source": "/energia-solar",
+      "destination": "/lp-energia-solar.html"
+    },
+    {
+      "source": "/pousadas",
+      "destination": "/lp-pousadas.html"
+    },
+    {
+      "source": "/imobiliarias",
+      "destination": "/lp-imobiliarias.html"
+    },
+    {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "orcamento.zunno.digital" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "orcamento.zunno.digital"
+        }
+      ],
       "destination": "/orcamento.html"
     },
     {
       "source": "/curso",
-      "has": [{ "type": "host", "value": "nfc.zunno.digital" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "nfc.zunno.digital"
+        }
+      ],
       "destination": "/nfc-curso.html"
     },
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "nfc.zunno.digital" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "nfc.zunno.digital"
+        }
+      ],
       "destination": "/nfc.html"
     },
     {
