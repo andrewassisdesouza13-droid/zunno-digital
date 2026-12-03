@@ -8,6 +8,7 @@ const DEFAULT_CONFIG = {
   },
   messages: {
     primary: "Quero conversar com a Zunno.Digital sobre minha garagem",
+    home: "Oi, vim pelo site da Zunno e quero falar sobre o meu negócio.",
     final: "Quero falar com a Zunno.Digital sobre minha garagem",
     default: "Quero falar com a Zunno.Digital"
   }
