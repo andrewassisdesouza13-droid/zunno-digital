@@ -3,6 +3,10 @@
   "buildCommand": null,
   "rewrites": [
     {
+      "source": "/links",
+      "destination": "/links.html"
+    },
+    {
       "source": "/dentistas",
       "destination": "/lp-dentistas.html"
     },
